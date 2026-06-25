@@ -1,0 +1,6 @@
+{
+  "name": "Smart Civic Reporter",
+  "description": "A smart public infrastructure damage reporting and tracking system featuring AI-powered damage classification and civic rewards.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
